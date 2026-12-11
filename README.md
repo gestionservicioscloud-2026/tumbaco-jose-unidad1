@@ -20,6 +20,7 @@ Agrega una fila por cada tarea o taller cuando la empieces. Cada entrega vive en
 | Carpeta | Entrega | Estado | Fecha de entrega |
 | --- | --- | --- | --- |
 | [`tarea-00-ejemplo`](tarea-00-ejemplo/) | Ejemplo de estructura (no se califica) | Ejemplo | — |
+| [`taller-01-opciones-cloud`](taller-01-opciones-cloud/) | Taller 01 · Opciones cloud: compra, IaaS, PaaS o SaaS | Entregado | 2026-12-10 |
 
 ## Estructura del repositorio
 
