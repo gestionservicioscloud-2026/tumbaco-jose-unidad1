@@ -7,11 +7,11 @@
 
 | Campo | Valor |
 | --- | --- |
-| Nombre completo | _Escribe aquí tu nombre_ |
-| Usuario de GitHub | _@tu-usuario_ |
-| Paralelo | _A / B / C_ |
-| Unidad | _1_ |
-| Correo institucional | _tu_correo@uide.edu.ec_ |
+| Nombre completo | José Sebastián Tumbaco Aguirre |
+| Usuario de GitHub | @Sebas-2702 |
+| Paralelo | A |
+| Unidad | 1 |
+| Correo institucional | jotumbacoag@uide.edu.ec |
 
 ## Entregas de la unidad
 
@@ -20,7 +20,6 @@ Agrega una fila por cada tarea o taller cuando la empieces. Cada entrega vive en
 | Carpeta | Entrega | Estado | Fecha de entrega |
 | --- | --- | --- | --- |
 | [`tarea-00-ejemplo`](tarea-00-ejemplo/) | Ejemplo de estructura (no se califica) | Ejemplo | — |
-| `tarea-01-...` | _Nombre de la tarea_ | En progreso | _dd/mm/aaaa_ |
 
 ## Estructura del repositorio
 
